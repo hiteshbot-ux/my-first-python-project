@@ -8,3 +8,4 @@ Git, GitHub and AI Automation.
 
 One day, I want to build my own AI systems.
 I am experimenting with GitHub branches!
+I am now learning Git using Anaconda Prompt!
