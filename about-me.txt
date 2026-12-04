@@ -1,6 +1,7 @@
 My name is Hitesh.
 
 I am learning programming from scratch.
+I am also learning how Git and GitHub work.
 
 My current goal is to learn Python,
 Git, GitHub and AI Automation.
